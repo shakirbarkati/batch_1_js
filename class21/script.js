@@ -71,6 +71,4 @@ const backend = ["Node.js", " Express"];
 const skills = frontend.concat(backend);
 
 console.log(`Frontend launguages: ${frontend} `)
-console.log(`Backend launguages: ${backend} `)
-
-
+console.log(`Backend launguages: ${backend} `);
